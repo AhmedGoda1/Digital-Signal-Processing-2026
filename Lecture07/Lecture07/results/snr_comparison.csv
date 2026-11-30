@@ -1,0 +1,4 @@
+signal,reference_snr_full_db,reference_snr_speech_db,leadin_residual_noise_db,hum_50hz_rel_db,speech_gain
+noisy input,4.02,4.21,0.0,0.0,1.0
+gate prop_decrease=0.5,7.37,7.47,-6.24,-8.53,0.73
+gate prop_decrease=1.0,5.01,5.01,-29.06,-25.11,0.46
