@@ -1,0 +1,5 @@
+Created analysis.mlx
+executeAndSave failed (Unable to open or load the Editor.); outputs will be produced by export Run=true
+ERROR exporting pdf: C:\Users\agoda\OneDrive\Desktop\Savonia\Digital-Signal-Processing-2026\Digital-Signal-Processing-2026\Lecture08\analysis.mlx: Can't open file.
+ERROR writing README: Unable to find or open 'C:\Users\agoda\OneDrive\Desktop\Savonia\Digital-Signal-Processing-2026\Digital-Signal-Processing-2026\Lecture08\results\segmentation_results.csv'. Check the path and filename or file permissions.
+BUILD FAILED
